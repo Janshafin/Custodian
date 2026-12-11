@@ -1,3 +1,7 @@
+<a href="https://github.com/Janshafin"><img src="docs/klein-plate.webp" width="100%" alt="Lot 04, Custodian. Blocks travel toward a plaster gate: plaster intents pass and turn gold, black intents stop at the gate and drop into a pit."></a>
+
+<sub>Lot 04 in <a href="https://github.com/Janshafin">Jan Shafin’s works</a> · Mock mode end to end · 4 of 4 malicious intents blocked · live transaction not yet recorded</sub>
+
 # 🏛️ Custodian
 
 **A multi-agent treasury swarm with KeeperHub as its execution boundary.**
